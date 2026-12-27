@@ -1,9 +1,9 @@
 $ErrorActionPreference = 'Stop'
 
-$url = 'https://github.com/tofuutils/tenv/releases/download/v4.16.9/tenv_v4.16.9_Windows_i386.zip'
-$url64 = 'https://github.com/tofuutils/tenv/releases/download/v4.16.9/tenv_v4.16.9_Windows_x86_64.zip'
-$checksum = '826d61804eed67bfb243ae54b065e71b551850d9e645f19dbc134b5c58fdb49e'
-$checksum64 = 'ee08dc687e3e97c7ef493a6a6da53b48acfa67f0589e227aee2d3f471bd188c9'
+$url = 'https://github.com/tofuutils/tenv/releases/download/v4.17.0/tenv_v4.17.0_Windows_i386.zip'
+$url64 = 'https://github.com/tofuutils/tenv/releases/download/v4.17.0/tenv_v4.17.0_Windows_x86_64.zip'
+$checksum = '2fba0fde9c046f4bbc7069e5a7987659a523247a5f25cb0cc35b011c936fd00f'
+$checksum64 = '622ac271bdf4f7cfc09a8011ccdbb44f7a35884d44f9e5efbbf39ac81ada365e'
 
 $unzipLocation = Split-Path -Parent $MyInvocation.MyCommand.Definition
 
